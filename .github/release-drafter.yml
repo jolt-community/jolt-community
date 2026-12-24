@@ -1,15 +1,5 @@
 name-template: '$RESOLVED_VERSION 🌈'
 tag-template: '$RESOLVED_VERSION'
-version-resolver:
-  minor:
-    labels:
-      - 'feature'
-  patch:
-    labels:
-      - 'fix'
-      - 'refactoring'
-      - 'chore'
-  default: patch
 autolabeler:
   - label: 'feature'
     branch:
@@ -27,14 +17,21 @@ autolabeler:
       - '/dependabot\/.+/'
 categories:
   - title: '🚀 Features'
-    label: 'feature'
+    semver-increment: minor
+    when:
+      label: 'feature'
   - title: '🐛 Bug Fixes'
-    label: 'fix'
+    when:
+      label: 'fix'
   - title: '🔀 Refactoring'
-    label: 'refactoring'
+    when:
+      label: 'refactoring'
   - title: '🧰 Maintenance'
-    label: 'chore'
-change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
+    when:
+      label: 'chore'
+  - type: version-resolver
+    semver-increment: patch
+change-template: '- $CHANGE_TITLE @$CHANGE_AUTHOR ($CHANGE_REFERENCE)'
 template: |
   ## Changes
 
