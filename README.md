@@ -23,10 +23,11 @@ This repository is a community-maintained fork of JOLT. For the original version
    6. [Getting Transform Help](#getting-transform-help)
    7. [Why Jolt Exists](#why-jolt-exists)
    8. [Alternatives](#alternatives)
-   9. [Performance](#performance)
-   10. [CLI](#jolt-cli)
-   11. [Release Checklist](#release-checklist)
-   12. [Release Notes](#release-notes)
+   9. [Other-language Implementations](#other-language-implementations)
+   10. [Performance](#performance)
+   11. [CLI](#jolt-cli)
+   12. [Release Checklist](#release-checklist)
+   13. [Release Notes](#release-notes)
 
 ## Overview
 
@@ -158,6 +159,12 @@ Being in the Java JSON processing "space", here are some other interesting JSON 
 * [jq](https://stedolan.github.io/jq) - Awesome command line tool to extract data from JSON files (use it all the time, available via brew)
 * [JsonPath](https://github.com/jayway/JsonPath) - Java : Extract data from JSON using XPATH like syntax.
 * [JsonSurfer](https://github.com/jsurfer/JsonSurfer) - Java : Streaming JsonPath processor dedicated to processing big and complicated JSON data.
+
+## Other-language Implementations
+
+These are independent ports of JOLT to other languages, maintained outside this project; they are not part of JOLT Community Edition.
+
+* [golt](https://github.com/emmansun/golt) - Go : Chainr spec compatible implementation (Apache-2.0) with a mapping table DSL, CLI tools, an agent skill and a browser playground.
 
 ## Performance
 
